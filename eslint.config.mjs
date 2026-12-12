@@ -11,6 +11,7 @@ export default defineConfig([
 		files: ['**/*.{js,jsx,ts,tsx}'],
 		extends: [
 			js.configs.recommended,
+			tseslint.configs.recommended,
 			reactHooks.configs.flat.recommended,
 			reactRefresh.configs.vite,
 		],
@@ -18,9 +19,5 @@ export default defineConfig([
 			globals: globals.browser,
 			parserOptions: { ecmaFeatures: { jsx: true } },
 		},
-	},
-	{
-		files: ['**/*.{ts,tsx}'],
-		extends: [tseslint.configs.recommended],
 	},
 ]);

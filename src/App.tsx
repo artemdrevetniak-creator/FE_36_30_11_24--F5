@@ -9,9 +9,9 @@ function App() {
 		<>
 			<Header></Header>
 			<main>
-				{/* <UserCard name='Alex' role='Frontend Developer' />
-        <UserCard role='UI/UX Designer' />
-        <UserCard name='Ignat' role='Backend Developer' /> */}
+				<UserCard name='Alex' role='Frontend Developer' />
+				<UserCard role='UI/UX Designer' />
+				<UserCard name='Ignat' role='Backend Developer' />
 				<MemberCard>
 					<h2>Alex</h2>
 					<p>Frontend Developer</p>
